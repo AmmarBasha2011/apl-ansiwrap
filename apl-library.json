@@ -1,20 +1,20 @@
 {
-  "name": "ansiwrap",
-  "package": "ansiwrap",
-  "version": "1.0.0",
-  "title": "مكتبة ansiwrap — مكتبة ansiwrap للغة APL للغة APL",
-  "description": "مكتبة ansiwrap للغة APL. كلمات عربية للغة APL تلف حزمة ansiwrap.",
-  "entry": "ansiwrap_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ansiwrap"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ansiwrap"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ansiwrap"
+ "name": "ansiwrap",
+ "package": "ansiwrap",
+ "version": "1.0.0",
+ "title": "مكتبة ansiwrap للغة APL",
+ "description": "مكتبة ansiwrap للغة APL. كلمات عربية للغة APL تلف حزمة ansiwrap.",
+ "entry": "ansiwrap_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ansiwrap"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ansiwrap"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ansiwrap"
 }
