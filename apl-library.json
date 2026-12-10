@@ -3,7 +3,7 @@
  "package": "ansiwrap",
  "version": "1.0.0",
  "title": "مكتبة ansiwrap للغة APL",
- "description": "مكتبة ansiwrap للغة APL. كلمات عربية للغة APL تلف حزمة ansiwrap.",
+ "description": "لفّ النصوص مع مراعاة ألوان ANSI بأسماء عربية: تتبع حالة التنسيق أثناء اللفّ.",
  "entry": "ansiwrap_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
